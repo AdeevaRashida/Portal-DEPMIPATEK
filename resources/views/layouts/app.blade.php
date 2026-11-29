@@ -15,7 +15,11 @@
 </head>
 
 <body>
-    @include('partials.navbar')
+    @hasSection('navbar')
+        @yield('navbar')
+    @else
+        @include('partials.navbar')
+    @endif
 
     <main>
         @yield('content')

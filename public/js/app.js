@@ -181,16 +181,6 @@ function initLogin() {
       return;
     }
 
-    var username = fields[0].input.value;
-    var password = fields[1].input.value;
-
-    if (username === 'user' && password === '12345') {
-      window.location.href = form.getAttribute('data-redirect');
-    } else {
-      alertText.textContent = 'Username atau password salah. Silakan coba lagi.';
-      alertBox.hidden = false;
-      fields[1].input.value = '';
-      fields[1].input.focus();
-    }
+    form.submit();
   });
 }

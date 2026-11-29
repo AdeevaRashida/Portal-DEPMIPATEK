@@ -233,8 +233,11 @@ main {
 }
 
 .navbar-btn {
+  background: transparent;
+  font-family: var(--font-body);
   font-size: 0.92rem;
   white-space: nowrap;
+  cursor: pointer;
 }
 
 .navbar-login:hover,
@@ -584,6 +587,13 @@ main {
 
 .service-card:hover {
   background: var(--stone-500);
+}
+
+.service-empty {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--ink-soft);
+  text-align: center;
 }
 
 .faq {
@@ -1384,6 +1394,10 @@ html:hover::-webkit-scrollbar-thumb {
   .navbar-btn {
     padding: 8px 14px;
     font-size: 0.88rem;
+  }
+
+  .navbar-btn-label {
+    display: none;
   }
 
   .hero .btn {

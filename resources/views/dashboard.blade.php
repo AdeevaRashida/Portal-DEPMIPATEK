@@ -13,9 +13,11 @@
         <h1 class="section-heading">Akses Layanan DEPMIPATEK</h1>
 
         <div class="service-grid">
-            @foreach($services as $service)
-            <a href="{{ $service['url'] }}" class="service-card">{{ $service['title'] }}</a>
-            @endforeach
+            @forelse($services as $service)
+            <a href="{{ $service->url }}" class="service-card">{{ $service->title }}</a>
+            @empty
+            <p class="service-empty">Belum ada layanan yang tersedia.</p>
+            @endforelse
         </div>
     </div>
 </section>
@@ -23,3 +25,4 @@
 @include('partials.faq')
 
 @endsection
+

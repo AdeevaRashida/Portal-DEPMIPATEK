@@ -2,6 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Service;
+use Illuminate\Http\Request;
 use Illuminate\Support\Collection;
 use Illuminate\View\View;
 
@@ -12,7 +14,6 @@ class PageController extends Controller
         return view('home', ['faqs' => $this->faqs()]);
     }
 
-    //ini nanti diganti pake auth, sementara ini pake dummy data dulu
     public function login(): View
     {
         return view('login');
@@ -25,15 +26,12 @@ class PageController extends Controller
         return view('depmipatek', ['misi' => $misi]);
     }
 
-    public function dashboard(): View
+    public function dashboard(Request $request): View
     {
         return view('dashboard', [
             'faqs' => $this->faqs(),
-            'services' => $this->services(),
-            'user' => [
-                'name' => 'Nama User',
-                'photo' => 'images/profile.jpg',
-            ],
+            'services' => Service::orderBy('id')->get(),
+            'user' => $request->user(),
         ]);
     }
 
@@ -65,22 +63,6 @@ class PageController extends Controller
                 'answer' => 'AKSARA menyediakan informasi dan layanan akademik yang terintegrasi bagi Taruna, Dosen, dan Civitas Akademika.',
             ],
         ];
-    }
-
-    //nanti servicesnya manggil ke database (link ke website lain), tapi sementara ini pake dummy data dulu
-    private function services(): array
-    {
-        $services = [];
-
-        for ($i = 1; $i <= 8; $i++) {
-            $services[] = [
-                // 'title' => 'Layanan ' . $i,
-                'title' => 'Coming Soon.',
-                'url' => '#',
-            ];
-        }
-
-        return $services;
     }
 
     private function misiPoints(): Collection
