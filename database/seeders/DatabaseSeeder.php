@@ -6,6 +6,7 @@ use App\Enums\UserRole;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Str;
 
 class DatabaseSeeder extends Seeder
 {
@@ -16,12 +17,16 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        User::updateOrCreate(
+        $password = env('SEED_SUPERADMIN_PASSWORD') ?: Str::random(16);
+
+        $superAdmin = User::firstOrCreate(
             ['username' => 'superadmin'],
-            [
-                'password' => env('SEED_SUPERADMIN_PASSWORD', 'password'),
-                'role' => UserRole::SuperAdmin,
-            ],
+            ['password' => $password, 'role' => UserRole::SuperAdmin],
         );
+
+        if ($superAdmin->wasRecentlyCreated && ! env('SEED_SUPERADMIN_PASSWORD')) {
+            $this->command?->warn("Superadmin dibuat. Password (hanya tampil sekali): {$password}");
+        }
     }
 }
+

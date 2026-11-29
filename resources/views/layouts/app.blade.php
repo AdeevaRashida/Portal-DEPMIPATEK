@@ -14,7 +14,7 @@
     @stack('styles')
 </head>
 
-<body>
+<body class="overflow-auto no-scrollbar">
     @hasSection('navbar')
         @yield('navbar')
     @else
