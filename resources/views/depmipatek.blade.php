@@ -106,7 +106,7 @@
 
     <section class="section section-tight">
         <div class="container">
-            <h2 class="section-heading">Program Studi Depmipatek</h2>
+            <h2 class="section-heading">Bidang Operasional Administrasi Pengajar DEPMIPATEK</h2>
 
             <div class="prodi-grid">
                 <div class="prodi-card">
@@ -115,16 +115,14 @@
                             stroke-linejoin="round">
                             <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
                         </svg>
-                        Teknik Elektro Pertahanan
+                        Pengetahuan Dasar Teknologi
                     </h3>
                     <ul>
-                        <li>Rangkaian Listrik</li>
-                        <li>Jaringan, Antena dan Telekomunikasi</li>
-                        <li>Teknik Digital</li>
-                        <li>Sistem Kontrol</li>
-                        <li>Aerodinamika dan Propulsi</li>
-                        <li>Sistem Mikrokontroler</li>
-                        <li>Operational Amplifier</li>
+                        <li>Teknologi Informasi</li>
+                        <li>Kecerdasan Buatan</li>
+                        <li>Pengetahuan Dasar Cyber</li>
+                        <li>Pengetahuan Dasar Sandi</li>
+                        <li>Drone</li>
                     </ul>
                 </div>
 
@@ -134,16 +132,13 @@
                             stroke-linecap="round" stroke-linejoin="round">
                             <path d="M12 2L19.5 9h-4L21 15h-4.5L22 21H2l5.5-6H3l5.5-6h-4L12 2z"></path>
                         </svg>
-                        Ilmu Dasar MIPA
+                        Fisika, Balistika, Kimia Dasar, dan Kimia Handak
                     </h3>
                     <ul>
-                        <li>Matematika</li>
+                        <li>Fisika</li>
                         <li>Balistika</li>
-                        <li>Statistika</li>
-                        <li>Fisika Terapan</li>
+                        <li>Kimia Dasar</li>
                         <li>Kimia Handak</li>
-                        <li>Pengetahuan Dasar Cyber</li>
-                        <li>Teknologi Informasi</li>
                     </ul>
                 </div>
 
@@ -156,15 +151,11 @@
                                 d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z">
                             </path>
                         </svg>
-                        Teknik Mesin Pertahanan
+                        Matematika & Statistika
                     </h3>
                     <ul>
-                        <li>Menggambar Teknik</li>
-                        <li>Bahan Teknik</li>
-                        <li>Termodinamika</li>
-                        <li>Mekatronika</li>
-                        <li>Elemen Mesin</li>
-                        <li>Motor Bakar</li>
+                        <li>Matematika</li>
+                        <li>Statistika</li>
                     </ul>
                 </div>
             </div>
