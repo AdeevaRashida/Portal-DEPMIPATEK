@@ -1,6 +1,6 @@
 @extends('layouts.auth')
 
-@section('title', 'Login | AKSARA DEPMIPATEK')
+@section('title', 'Login |  DEPMIPATEK')
 
 @section('content')
 

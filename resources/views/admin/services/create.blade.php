@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Tambah Layanan | AKSARA DEPMIPATEK')
+@section('title', 'Tambah Layanan | DEPMIPATEK')
 
 @section('content')
 

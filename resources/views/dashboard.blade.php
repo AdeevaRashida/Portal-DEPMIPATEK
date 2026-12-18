@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Akses Layanan | AKSARA DEPMIPATEK')
+@section('title', 'Akses Layanan |  DEPMIPATEK')
 
 @section('navbar')
     @include('partials.navbar-auth')

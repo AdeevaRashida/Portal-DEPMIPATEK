@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'AKSARA DEPMIPATEK')
+@section('title', ' DEPMIPATEK')
 
 @section('content')
 
 <section class="hero hero-landing" style="background-image: url('{{ asset('images/hero-depmipatek.png') }}');">
     <div class="container">
-        <h1 class="hero-title">AKSARA DEPMIPATEK</h1>
+        <h1 class="hero-title">DEPMIPATEK</h1>
         <p class="hero-subtitle">
             Platform terintegrasi untuk mengelola informasi dan layanan akademik bagi Taruna,
             Dosen, dan Civitas Akademika di lingkungan Akademi Militer, khususnya DEPMIPATEK.
@@ -36,9 +36,9 @@
     <div class="container">
         <div class="about">
             <div class="about-body">
-                <h2 class="section-heading">Tentang AKSARA</h2>
+                <h2 class="section-heading">Tentang Portal</h2>
                 <p>
-                    AKSARA adalah sistem yang dirancang untuk mengintegrasikan berbagai
+                    Portal Depmpatek adalah sistem yang dirancang untuk mengintegrasikan berbagai
                     layanan akademik dalam satu platform digital.
                 </p>
                 <p>
@@ -73,7 +73,7 @@
 
 <section class="section">
     <div class="container">
-        <h2 class="section-heading">Alur Akses Layanan AKSARA</h2>
+        <h2 class="section-heading">Alur Akses Layanan </h2>
 
         <div class="flow">
             <div class="flow-step">

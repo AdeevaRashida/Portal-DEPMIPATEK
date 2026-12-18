@@ -5,7 +5,7 @@
                 <img src="{{ asset('images/logo.png') }}" alt="Logo Depmipatek" class="footer-logo">
                 <div class="footer-social">
                     <div>
-                        <h3>AKSARA DEPMIPATEK</h3>
+                        <h3>DEPMIPATEK</h3>
                         <p>Departemen Matematika, IPA, Teknologi</p>
                     </div>
                     <div>
@@ -54,6 +54,6 @@
     </div>
 
     <div class="footer-bottom">
-        &copy; {{ date('Y') }} AKSARA Depmipatek
+        &copy; {{ date('Y') }} DEPMIPATEK
     </div>
 </footer>
